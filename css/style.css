@@ -10,6 +10,9 @@
     --texto: #335047;
     --linha: #C9D6CD;
     --rejunte: #BCC9C0;
+
+    --luz: #FAF0D2;
+    --sombra: #DCD5B8;
 }
 
 /*Base*/
@@ -196,6 +199,104 @@ a {
     background: var(--rejunte);
 }
 
+/*Abertura*/
+.faixa-topo {
+    display: block;
+    width: 100%;
+    height: 56px;
+    background: var(--rejunte);
+}
+
+.abertura {
+    padding: 40px 0 72px;
+}
+
+.abertura-grade {
+    display: grid;
+    gap: 56px;
+}
+
+.abertura-resumo {
+    max-width: 34rem;
+    margin-top: 20px;
+    font-size: 1.125rem;
+}
+
+.abertura-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+    margin-top: 28px;
+}
+
+.botao-grande {
+    min-height: 54px;
+    padding: 0 24px;
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--verde);
+    text-decoration-color: var(--sol);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.link:hover {
+    text-decoration-color: var(--verde);
+}
+
+.abertura-local {
+    max-width: 34rem;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--linha);
+}
+
+.abertura-local strong {
+    font-weight: 600;
+    color: var(--verde);
+}
+
+.painel {
+    width: 100%;
+    max-width: 440px;
+}
+
+.painel svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.painel figcaption {
+    max-width: 20rem;
+    margin-top: 12px;
+    font-size: 0.875rem;
+}
+
+.painel-rejunte {
+    fill: var(--rejunte);
+}
+
+.painel-parede {
+    fill: var(--salvia);
+    stroke: var(--fundo);
+    stroke-width: 8;
+}
+
+.painel-sombra {
+    fill: var(--sombra);
+}
+
+.painel-luz {
+    fill: var(--luz);
+}
+
 /*Rodapé*/
 .rodape {
     padding: 48px 0;
@@ -219,6 +320,28 @@ a {
 
     .botao {
         padding: 0 20px;
+    }
+
+    .faixa-topo {
+        display: none;
+    }
+
+    .abertura {
+        padding: 72px 0 112px;
+    }
+
+    .abertura-grade {
+        grid-template-columns: 1.25fr 1fr;
+        align-items: center;
+        gap: 48px;
+    }
+
+    .botao-grande {
+        padding: 0 28px;
+    }
+
+    .painel {
+        justify-self: end;
     }
 
     .menu {

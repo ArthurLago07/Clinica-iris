@@ -57,9 +57,86 @@
     </header>
 
     <main id="conteudo">
-        <section class="secao" id="abertura">
-            <div class="largura">
-                <h1>Primeiro a gente olha a sua pele de perto.</h1>
+               <svg class="faixa-topo" viewBox="248 0 1118 64" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+            <use href="#fileira"/>
+            <use href="#fileira" x="1116"/>
+        </svg>
+
+        <section class="abertura" id="abertura">
+            <div class="largura abertura-grade">
+                <div class="abertura-texto">
+                    <h1>Primeiro a&nbsp;gente olha a&nbsp;sua pele de&nbsp;perto.</h1>
+                    <p class="abertura-resumo">Você conta o que incomoda e o que já tentou. A gente examina, explica as opções e, quando não faz sentido tratar, também diz.</p>
+
+                    <div class="abertura-acoes">
+                        <a class="botao botao-grande" href="#agendar">Agendar minha avaliação</a>
+                        <a class="link" href="#tratamentos">Ver tratamentos por incômodo</a>
+                    </div>
+
+                    <p class="abertura-local"><strong>CLS 305, Asa Sul.</strong> Um paciente por vez, com hora marcada. Segunda a sexta, das 9h às 19h. Sábado, das 9h às 13h.</p>
+                </div>
+
+                <figure class="painel">
+                    <svg viewBox="0 0 374 498" role="img" aria-label="Painel de azulejos em forma de arco, com um arco de luz menor e o sol">
+                        <defs>
+                            <clipPath id="corte-painel">
+                                <path d="M0 498V187a187 187 0 0 1 374 0v311z"/>
+                            </clipPath>
+                            <clipPath id="corte-luz">
+                                <path d="M218 498V280a62 62 0 0 1 124 0v218z"/>
+                            </clipPath>
+                        </defs>
+
+                        <g clip-path="url(#corte-painel)">
+                            <rect class="painel-rejunte" width="374" height="498"/>
+                            <use href="#peca-lisa" class="verde tom-1" transform="translate(2 2)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(64 2) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="verde tom-1" transform="translate(126 2) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(188 2) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="azul tom-1" transform="translate(250 2) rotate(270 30 30)"/>
+                            <use href="#peca-lisa" class="verde" transform="translate(312 2)"/>
+                            <use href="#peca-curva" class="azul tom-1" transform="translate(2 64) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(64 64) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="verde tom-1" transform="translate(126 64) rotate(90 30 30)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(188 64)"/>
+                            <use href="#peca-curva" class="noite" transform="translate(250 64) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="noite tom-1" transform="translate(312 64) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(2 126) rotate(90 30 30)"/>
+                            <use href="#peca-curva" class="azul tom-2" transform="translate(64 126)"/>
+                            <use href="#peca-lisa" class="noite" transform="translate(126 126)"/>
+                            <use href="#peca-arco" class="verde" transform="translate(188 126)"/>
+                            <use href="#peca-curva" class="azul tom-1" transform="translate(250 126) rotate(90 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(312 126)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(2 188) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="verde tom-1" transform="translate(64 188) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(126 188) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="azul tom-1" transform="translate(188 188) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(312 188) rotate(270 30 30)"/>
+                            <use href="#peca-curva" class="noite tom-1" transform="translate(2 250) rotate(90 30 30)"/>
+                            <use href="#peca-lisa" class="verde" transform="translate(64 250)"/>
+                            <use href="#peca-curva" class="azul tom-2" transform="translate(126 250) rotate(90 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(188 250)"/>
+                            <use href="#peca-lisa" class="noite" transform="translate(312 250)"/>
+                            <use href="#peca-arco" class="azul" transform="translate(2 312)"/>
+                            <use href="#peca-curva" class="verde tom-1" transform="translate(64 312) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(126 312) rotate(270 30 30)"/>
+                            <use href="#peca-lisa" class="noite tom-1" transform="translate(2 374)"/>
+                            <use href="#peca-curva" class="verde" transform="translate(64 374) rotate(90 30 30)"/>
+                            <use href="#peca-curva" class="verde tom-2" transform="translate(126 374)"/>
+                            <use href="#peca-curva" class="verde tom-1" transform="translate(2 436) rotate(180 30 30)"/>
+                            <use href="#peca-curva" class="azul" transform="translate(64 436) rotate(270 30 30)"/>
+                            <use href="#peca-arco" class="verde tom-1" transform="translate(126 436)"/>
+
+                            <path class="painel-parede" d="M186 510V280a94 94 0 0 1 188 0v230z"/>
+                            <g clip-path="url(#corte-luz)">
+                                <rect class="painel-sombra" x="218" y="218" width="124" height="280"/>
+                                <path class="painel-luz" d="M234 498V280a62 62 0 0 1 124 0v218z"/>
+                                <circle class="peca-luz" cx="310" cy="272" r="22"/>
+                            </g>
+                        </g>
+                    </svg>
+                    <figcaption>O painel da recepção. Nenhum azulejo saiu com o tom igual ao do lado.</figcaption>
+                </figure>
             </div>
         </section>
 
@@ -96,6 +173,7 @@
 
     <div class="largura">
         <svg class="faixa" viewBox="0 0 1118 64" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+            <g id="fileira">
             <use href="#peca-curva" class="verde" transform="translate(2 2) rotate(180 30 30)"/>
             <use href="#peca-curva" class="verde tom-2" transform="translate(64 2) rotate(270 30 30)"/>
             <use href="#peca-curva" class="azul tom-1" transform="translate(126 2) rotate(90 30 30)"/>
@@ -113,7 +191,8 @@
             <use href="#peca-curva" class="verde" transform="translate(870 2)"/>
             <use href="#peca-arco" class="azul tom-2" transform="translate(932 2)"/>
             <use href="#peca-curva" class="noite" transform="translate(994 2) rotate(180 30 30)"/>
-            <use href="#peca-curva" class="verde tom-1" transform="translate(1056 2) rotate(270 30 30)"/>  
+            <use href="#peca-curva" class="verde tom-1" transform="translate(1056 2) rotate(270 30 30)"/> 
+            </g> 
         </svg>
     </div>
 
