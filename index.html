@@ -201,9 +201,68 @@
             </div>
        </section>
 
-        <section class="secao" id="agendar">
+                <section class="secao" id="agendar">
             <div class="largura">
-                <h2>Marcar uma avaliação</h2>
+                <div class="agendar bloco-verde">
+                    <h2>Marcar uma avaliação</h2>
+                    <p class="agendar-resumo">Preencha os quatro campos e confira a mensagem. Ela só sai quando você mandar.</p>
+
+                    <form class="agendar-form" id="form-agendar" novalidate>
+                        <div class="agendar-campos">
+                            <div class="campo">
+                                <label for="nome">Seu nome</label>
+                                <input type="text" id="nome" name="nome" maxlength="60" autocomplete="name" aria-describedby="erro-nome">
+                                <p class="campo-erro" id="erro-nome" hidden>Escreva seu nome.</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="incomodo">O que te incomoda</label>
+                                <select id="incomodo" name="incomodo" aria-describedby="erro-incomodo">
+                                    <option value="">Escolha uma opção</option>
+                                    <option value="manchas">Manchas</option>
+                                    <option value="acne">Acne e marcas</option>
+                                    <option value="linhas">Linhas de expressão</option>
+                                    <option value="flacidez">Flacidez</option>
+                                    <option value="pelos">Pelos</option>
+                                    <option value="textura">Textura áspera</option>
+                                    <option value="nao-sei">Ainda não sei dizer</option>
+                                </select>
+                                <p class="campo-erro" id="erro-incomodo" hidden>Escolha um incômodo ou "Ainda não sei dizer".</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="dia">Melhor dia</label>
+                                <select id="dia" name="dia" aria-describedby="erro-dia">
+                                    <option value="">Escolha um dia</option>
+                                    <option value="na segunda">Segunda</option>
+                                    <option value="na terça">Terça</option>
+                                    <option value="na quarta">Quarta</option>
+                                    <option value="na quinta">Quinta</option>
+                                    <option value="na sexta">Sexta</option>
+                                    <option value="no sábado">Sábado</option>
+                                </select>
+                                <p class="campo-erro" id="erro-dia" hidden>Escolha o melhor dia para você.</p>
+                            </div>
+
+                            <fieldset class="campo" aria-describedby="aviso-sabado erro-periodo">
+                                <legend>Período</legend>
+                                <div class="periodos">
+                                    <label class="periodo"><input type="radio" id="manha" name="periodo" value="de manhã"> Manhã</label>
+                                    <label class="periodo"><input type="radio" id="tarde" name="periodo" value="à tarde"> Tarde</label>
+                                </div>
+                                <p class="campo-aviso" id="aviso-sabado" hidden>No sábado a clínica fecha às 13h, por isso só de manhã.</p>
+                                <p class="campo-erro" id="erro-periodo" hidden>Escolha manhã ou tarde.</p>
+                            </fieldset>
+                        </div>
+
+                        <div class="agendar-envio">
+                            <h3>Sua mensagem</h3>
+                            <p class="balao" id="mensagem"></p>
+                            <button class="botao botao-grande botao-claro" type="submit">Abrir no WhatsApp</button>
+                            <p class="agendar-nota">A clínica é fictícia, então a mensagem vai sem número: você escolhe o contato. Nada fica salvo neste site.</p>
+                        </div>
+                    </form>
+                </div>
             </div>
         </section>
 

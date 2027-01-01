@@ -64,12 +64,11 @@ const fichaLista = document.querySelector("#ficha-lista");
 const fichaBotao = document.querySelector("#ficha-botao");
 const telaPequena = window.matchMedia("(max-width: 799px)");
 
-let incomodoEscolhido = "";
-
 function mostrarIncomodo(chave) {
     const incomodo = incomodos[chave];
 
-    incomodoEscolhido = chave;
+    campoIncomodo.value = chave;
+    atualizarAgendamento();
     fichaTitulo.textContent = incomodo.titulo;
     fichaTexto.textContent = incomodo.texto;
     fichaLista.innerHTML = incomodo.tratamentos
@@ -92,3 +91,86 @@ function mostrarIncomodo(chave) {
 botoesIncomodo.forEach((botao) => {
     botao.addEventListener("click", () => mostrarIncomodo(botao.dataset.incomodo));
 });
+
+
+// Agendamento
+const formAgendar = document.querySelector("#form-agendar");
+const campoNome = document.querySelector("#nome");
+const campoIncomodo = document.querySelector("#incomodo");
+const campoDia = document.querySelector("#dia");
+const campoManha = document.querySelector("#manha");
+const campoTarde = document.querySelector("#tarde");
+const avisoSabado = document.querySelector("#aviso-sabado");
+const mensagem = document.querySelector("#mensagem");
+
+function periodoEscolhido() {
+    if (campoManha.checked) return campoManha.value;
+    if (campoTarde.checked) return campoTarde.value;
+    return "";
+}
+
+function montarMensagem() {
+    const nome = campoNome.value.trim() || "(seu nome)";
+    const dia = campoDia.value || "(melhor dia)";
+    const periodo = periodoEscolhido() || "(período)";
+    let assunto = "para conversar sobre (o que te incomoda)";
+
+    if (campoIncomodo.value === "nao-sei") {
+        assunto = "e ainda não sei dizer bem o que me incomoda";
+    } else if (campoIncomodo.value) {
+        const opcao = campoIncomodo.selectedOptions[0];
+        assunto = `para conversar sobre ${opcao.text.toLowerCase()}`;
+    }
+
+    return `Oi! Meu nome é ${nome}. Quero marcar uma avaliação ${assunto}. Posso ${dia}, ${periodo}.`;
+}
+
+function mostrarErro(campo, temErro) {
+    document.querySelector(`#erro-${campo.name}`).hidden = !temErro;
+
+    if (campo.type !== "radio") {
+        campo.setAttribute("aria-invalid", temErro);
+    }
+}
+
+function atualizarAgendamento() {
+    const sabado = campoDia.value === "no sábado";
+
+    campoTarde.disabled = sabado;
+    avisoSabado.hidden = !sabado;
+
+    if (sabado) {
+        campoManha.checked = true;
+    }
+
+    if (campoNome.value.trim()) mostrarErro(campoNome, false);
+    if (campoIncomodo.value) mostrarErro(campoIncomodo, false);
+    if (campoDia.value) mostrarErro(campoDia, false);
+    if (periodoEscolhido()) mostrarErro(campoManha, false);
+
+    mensagem.textContent = montarMensagem();
+}
+
+function enviarAgendamento(evento) {
+    evento.preventDefault();
+
+    const faltando = [];
+
+    if (!campoNome.value.trim()) faltando.push(campoNome);
+    if (!campoIncomodo.value) faltando.push(campoIncomodo);
+    if (!campoDia.value) faltando.push(campoDia);
+    if (!periodoEscolhido()) faltando.push(campoManha);
+
+    if (faltando.length > 0) {
+        faltando.forEach((campo) => mostrarErro(campo, true));
+        faltando[0].focus();
+        return;
+    }
+
+    const link = `https://wa.me/?text=${encodeURIComponent(montarMensagem())}`;
+    window.open(link, "_blank", "noopener");
+}
+
+formAgendar.addEventListener("input", atualizarAgendamento);
+formAgendar.addEventListener("submit", enviarAgendamento);
+atualizarAgendamento();
