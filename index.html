@@ -6,10 +6,34 @@
     <title>Clínica Íris | Estética facial na Asa Sul</title>
     <meta name="description" content="Clínica de estética facial na Asa Sul, em Brasília. Conte o que te incomoda e marque uma avaliação presencial pelo WhatsApp">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Public+Sans:wght@400;600&display=swap">
 </head>
 <body>
     
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <svg class="pecas" aria-hidden="true">
+        <defs>
+            <g id="peca-curva">
+                <rect class="peca-base" width="60" height="60"/>
+                <path class="peca-desenho" d="M0 0H60A60 60 0 0 1 0 60Z"/>
+            </g>
+            <g id="peca-arco">
+                <rect class="peca-base" width="60" height="60"/>
+                <path class="peca-desenho" d="M6 60V30a24 24 0 0 1 48 0v30H42V30a12 12 0 0 0-24 0v30z"/>
+            </g>
+            <g id="peca-sol">
+                <rect class="peca-base" width="60" height="60"/>
+                <path class="peca-desenho" d="M0 60V30a30 30 0 0 1 60 0v30H46V30a16 16 0 0 0-32 0v30z"/>
+                <circle class="peca-luz" cx="30" cy="32" r="10"/>
+            </g>
+            <g id="peca-lisa">
+                <rect class="peca-base" width="60" height="60"/>
+            </g>
+        </defs>
+    </svg>
 
     <header class="topo">
         <div class="largura topo-linha">
@@ -69,6 +93,29 @@
             </div>
         </section>
     </main>
+
+    <div class="largura">
+        <svg class="faixa" viewBox="0 0 1118 64" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+            <use href="#peca-curva" class="verde" transform="translate(2 2) rotate(180 30 30)"/>
+            <use href="#peca-curva" class="verde tom-2" transform="translate(64 2) rotate(270 30 30)"/>
+            <use href="#peca-curva" class="azul tom-1" transform="translate(126 2) rotate(90 30 30)"/>
+            <use href="#peca-curva" class="azul" transform="translate(188 2)"/>
+            <use href="#peca-sol" class="verde tom-1" transform="translate(250 2)"/>
+            <use href="#peca-curva" class="azul tom-2" transform="translate(312 2) rotate(180 30 30)"/>
+            <use href="#peca-curva" class="azul" transform="translate(374 2) rotate(270 30 30)"/>
+            <use href="#peca-lisa" class="noite tom-1" transform="translate(436 2)"/>
+            <use href="#peca-arco" class="verde" transform="translate(498 2)"/>
+            <use href="#peca-curva" class="noite tom-2" transform="translate(560 2)"/>
+            <use href="#peca-curva" class="verde tom-1" transform="translate(622 2) rotate(180 30 30)"/>
+            <use href="#peca-curva" class="azul tom-1" transform="translate(684 2) rotate(270 30 30)"/>
+            <use href="#peca-lisa" class="verde" transform="translate(746 2)"/>
+            <use href="#peca-curva" class="verde tom-1" transform="translate(808 2) rotate(90 30 30)"/>
+            <use href="#peca-curva" class="verde" transform="translate(870 2)"/>
+            <use href="#peca-arco" class="azul tom-2" transform="translate(932 2)"/>
+            <use href="#peca-curva" class="noite" transform="translate(994 2) rotate(180 30 30)"/>
+            <use href="#peca-curva" class="verde tom-1" transform="translate(1056 2) rotate(270 30 30)"/>  
+        </svg>
+    </div>
 
     <footer class="rodape">
         <div class="largura">
