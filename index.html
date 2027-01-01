@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clínica Íris | Estética facial na Asa Sul</title>
     <meta name="description" content="Clínica de estética facial na Asa Sul, em Brasília. Conte o que te incomoda e marque uma avaliação presencial pelo WhatsApp">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -266,17 +267,62 @@
             </div>
         </section>
 
-        <section class="secao" id="duvidas">
-            <div class="largura">
+       <section class="secao bloco-salvia" id="duvidas">
+        <div class="largura duvidas">
+            <div>
                 <h2>Dúvidas frequentes</h2>
+                <p class="duvidas-resumo">Se a sua não estiver aqui, pergunte na avaliação. Ninguém estranha pergunta simples.</p>
             </div>
-        </section>
 
-        <section class="secao" id="onde-fica">
-            <div class="largura">
-                <h2>Onde fica a clínica</h2>
+            <div class="duvidas-lista">
+                <details>
+                    <summary>Dói?</summary>
+                    <p>Depende do tratamento. Muitos incomodam pouco, e alguns pedem anestésico em creme. Antes de começar, a gente explica o que você vai sentir.</p>
+                </details>
+                <details>
+                    <summary>Quantas sessões vou precisar?</summary>
+                    <p>Não dá para dizer sem ver a pele. Você sai da avaliação com uma estimativa por escrito, e ela pode mudar conforme a pele responde.</p>
+                </details>
+                <details>
+                    <summary>A avaliação é paga?</summary>
+                    <p>Sim. A gente passa o valor pelo WhatsApp antes de confirmar o horário. No dia, você não precisa fechar nenhum tratamento.</p>
+                </details>
+                <details>
+                    <summary>Estou grávida ou amamentando. Posso fazer?</summary>
+                    <p>Vários tratamentos e produtos ficam para depois. Avise antes de marcar e converse também com quem acompanha a sua gravidez.</p>
+                </details>
+                <details>
+                    <summary>Posso ir de maquiagem?</summary>
+                    <p>Melhor vir sem. Se vier direto do trabalho, tudo bem: a gente limpa o rosto antes do exame.</p>
+                </details>
+                <details>
+                    <summary>E se eu precisar remarcar?</summary>
+                    <p>Avise até o dia anterior, e a gente procura outro horário. Como é um paciente por vez, um atraso grande também pode pedir nova data.</p>
+                </details>
             </div>
-        </section>
+        </div>
+       </section>
+
+       <section class="secao local" id="onde-fica">
+        <div class="largura local-grade">
+            <div>
+                <h2>Onde fica a clínica</h2>
+                <address class="local-endereco">CLS 305, Asa Sul<br>Brasília, DF</address>
+                <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=CLS+305+Asa+Sul+Brasilia" target="_blank" rel="noopener">Ver a região no mapa</a>
+            </div>
+
+            <div>
+                <h3>Horários</h3>
+                <dl class="horarios">
+                    <div><dt>Segunda a sexta</dt><dd>9h às 19h</dd></div>
+                    <div><dt>Sábado</dt><dd>9h às 13h</dd></div>
+                    <div><dt>Domingo</dt><dd>Fechado</dd></div>
+                </dl>
+            <p class="local-aviso">Atendemos só com hora marcada.</p>
+            </div>
+        </div>
+       </section>
+
     </main>
 
     <div class="largura">
@@ -306,7 +352,38 @@
 
     <footer class="rodape">
         <div class="largura">
-            <p>Projeto conceito. A Clínica Íris é uma empresa fictícia.</p>
+            <div class="rodape-grade">
+                <div>
+                    <a class="logo" href="#">
+                        <svg class="logo-arco" viewBox="0 0 32 36" aria-hidden="true">
+                            <path d="M2 34V16a14 14 0 0 1 28 0v18h-7V16a7 7 0 0 0-14 0v18z" fill="currentColor"/>
+                            <circle cx="16" cy="17" r="5" fill="#E9C46A"/>
+                        </svg>
+                        Clínica Íris
+                    </a>
+                    <p class="rodape-resumo">Estética facial com avaliação presencial antes de qualquer tratamento.</p>
+                </div>
+
+                <nav class="rodape-menu" aria-label="Menu do rodapé">
+                    <a href="#tratamentos">Tratamentos</a>
+                    <a href="#avaliacao">Avaliação</a>
+                    <a href="#agendar">Marcar avaliação</a>
+                    <a href="#duvidas">Dúvidas</a>
+                    <a href="#onde-fica">Onde fica</a>
+                </nav>
+
+                <div class="rodape-contato">
+                    <p>CLS 305, Asa Sul<br>Brasília, DF</p>
+                    <p>Segunda a sexta, das 9h às 19h<br>Sábado, das 9h às 13h</p>
+                </div>
+            </div>
+
+            <div class="rodape-fim">
+                <p>© 2027 Clínica Íris</p>
+                <p>Projeto Conceito. A Clínica Íris é uma empresa fictícia.</p>
+                <p>Feito por <a class="rodape-autor" href="https://arthurlagodev.com.br/" target="_blank" rel="noopener">Arthur Lago</a></p>
+            </div>
+
         </div>
     </footer>
 
