@@ -10,6 +10,7 @@
     --texto: #335047;
     --linha: #C9D6CD;
     --rejunte: #BCC9C0;
+    --linha-verde: #48695F;
 
     --luz: #FAF0D2;
     --sombra: #DCD5B8;
@@ -297,6 +298,122 @@ a {
     fill: var(--luz);
 }
 
+/* Blocos de cor */
+.bloco-verde {
+    color: var(--salvia);
+    background: var(--verde);
+}
+
+.bloco-verde h2 {
+    color: var(--fundo);
+}
+
+.bloco-salvia {
+    background: var(--salvia);
+}
+
+/* Seletor de incômodos */
+[hidden] {
+    display: none !important;
+}
+
+.seletor-topo p {
+    max-width: 36rem;
+    margin-top: 16px;
+    font-size: 1.125rem;
+}
+
+.seletor {
+    display: grid;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.seletor-lista {
+    list-style: none;
+    border-top: 1px solid var(--linha-verde);
+}
+
+.seletor-lista li {
+    border-bottom: 1px solid var(--linha-verde);
+}
+
+.seletor-opcao {
+    width: 100%;
+    min-height: 56px;
+    padding: 12px 16px;
+    font: inherit;
+    font-size: 1.0625rem;
+    text-align: left;
+    color: var(--fundo);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.seletor-opcao:hover {
+    background: var(--verde-escuro);
+}
+
+.seletor-opcao:focus-visible {
+    position: relative;
+    z-index: 1;
+}
+
+.seletor-opcao[aria-pressed="true"] {
+    font-weight: 600;
+    color: var(--verde);
+    background: var(--salvia);
+}
+
+.ficha {
+    padding: 28px 20px;
+    color: var(--texto);
+    background: white;
+    scroll-margin-top: 16px;
+}
+
+.ficha-vazia {
+    background: var(--salvia);
+}
+
+.ficha h3 {
+    font-size: 1.75rem;
+}
+
+.ficha h3 + p {
+    max-width: 36rem;
+    margin-top: 12px;
+}
+
+.ficha-lista {
+    margin-top: 24px;
+}
+
+.ficha-lista div {
+    padding: 16px 0;
+    border-top: 1px solid var(--linha);
+}
+
+.ficha-lista dt {
+    font-weight: 600;
+    color: var(--verde);
+}
+
+.ficha-lista dd {
+    margin-top: 4px;
+}
+
+.ficha-aviso {
+    padding-top: 16px;
+    font-weight: 600;
+    color: var(--verde);
+}
+
+.ficha .botao {
+    margin-top: 20px;
+}
+
 /*Rodapé*/
 .rodape {
     padding: 48px 0;
@@ -342,6 +459,32 @@ a {
 
     .painel {
         justify-self: end;
+    }
+
+    .seletor-topo {
+        margin-left: 80px;
+    }
+
+    .seletor {
+        grid-template-columns: 1fr 1.6fr;
+        align-items: start;
+        gap: 48px;
+        margin-top: 48px;
+    }
+
+    .ficha {
+        margin-top: 32px;
+        padding: 32px;
+    }
+
+    .ficha-lista div {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr;
+        gap: 24px;
+    }
+
+    .ficha-lista dd {
+        margin-top: 0;
     }
 
     .menu {

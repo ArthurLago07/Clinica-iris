@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Public+Sans:wght@400;600&display=swap">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
     
@@ -140,13 +141,35 @@
             </div>
         </section>
 
-        <section class="secao" id="tratamentos">
+        <section class="secao bloco-verde" id="tratamentos">
             <div class="largura">
-                <h2>O que te incomoda hoje?</h2>
+                <div class="seletor-topo">
+                    <h2>O que te incomoda hoje?</h2>
+                    <p>Escolha um ponto e veja o que costuma entrar na conversa. É um começo, não uma indicação.</p>
+                </div>
+
+                <div class="seletor">
+                    <ul class="seletor-lista">
+                        <li><button class="seletor-opcao" type="button" data-incomodo="manchas" aria-pressed="false">Manchas</button></li>
+                        <li><button class="seletor-opcao" type="button" data-incomodo="acne" aria-pressed="false">Acne e marcas</button></li>
+                        <li><button class="seletor-opcao" type="button" data-incomodo="linhas" aria-pressed="false">Linhas de expressão</button></li>
+                        <li><button class="seletor-opcao" type="button" data-incomodo="flacidez" aria-pressed="false">Flacidez</button></li>
+                        <li><button class="seletor-opcao" type="button" data-incomodo="pelos" aria-pressed="false">Pelos</button></li>
+                        <li><button class="seletor-opcao" type="button" data-incomodo="textura" aria-pressed="false">Textura áspera</button></li>
+                    </ul>
+
+                    <div class="ficha ficha-vazia" id="ficha">
+                        <h3 id="ficha-titulo" aria-live="polite">Nada escolhido ainda</h3>
+                        <p id="ficha-texto">Escolha um incômodo da lista. Aqui aparecem três tratamentos que a gente costuma conversar para ele, com o lado chato também.</p>
+                        <dl class="ficha-lista" id="ficha-lista" hidden></dl>
+                        <p class="ficha-aviso">Nenhum tratamento é indicado sem avaliação presencial.</p>
+                        <a class="botao botao-grande" id="ficha-botao" href="#agendar" hidden>Conversar sobre isso</a>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="secao" id="avaliacao">
+        <section class="secao bloco-salvia" id="avaliacao">
             <div class="largura">
                 <h2>Como funciona a avaliação</h2>
             </div>
