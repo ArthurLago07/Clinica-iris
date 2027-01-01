@@ -611,11 +611,168 @@ a {
     font-size: 0.875rem;
 }
 
+/*Dúvidas*/
+.duvidas {
+    display: grid;
+    gap: 32px;
+}
+
+.duvidas-resumo {
+    max-width: 28rem;
+    margin-top: 16px;
+    font-size: 1.125rem;
+}
+
+.duvidas-lista {
+    border-top: 1px solid var(--linha-verde);
+}
+
+.duvidas-lista details {
+    border-bottom: 1px solid var(--linha-verde);
+}
+
+.duvidas-lista summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+    padding: 12px 8px;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--verde);
+    list-style: none;
+    cursor: pointer;
+}
+
+.duvidas-lista summary::-webkit-details-marker {
+    display: none;
+}
+
+.duvidas-lista summary::after {
+    content: "+";
+    flex-shrink: 0;
+    width: 24px;
+    font-size: 1.75rem;
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+}
+
+.duvidas-lista details[open] summary::after {
+    content: "−";
+}
+
+.duvidas-lista summary:hover {
+    background: var(--fundo);
+}
+
+.duvidas-lista details p {
+    max-width: 38rem;
+    padding: 12px 8px 24px;
+}
+
+/*Onde fica */
+.local-grade {
+    display: grid;
+    gap: 40px;
+}
+
+.local-endereco {
+    margin: 20px 0 12px;
+    font-size: 1.25rem;
+    font-style: normal;
+}
+
+.local h3 {
+    font-size: 1.5rem;
+}
+
+.horarios {
+    margin-top: 12px;
+}
+
+.horarios div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--linha);
+}
+
+.horarios dt {
+    font-weight: 600;
+    color: var(--verde);
+}
+
+.local-aviso {
+    margin-top: 16px;
+}
+
 /*Rodapé*/
 .rodape {
-    padding: 48px 0;
+    padding: 56px 0 32px;
     color: var(--salvia);
     background: var(--verde);
+}
+
+.rodape-grade {
+    display: grid;
+    gap: 32px;
+}
+
+.rodape .logo {
+    color: var(--fundo);
+}
+
+.rodape-resumo {
+    max-width: 20rem;
+    margin-top: 8px;
+}
+
+.rodape-menu {
+    display: grid;
+    justify-content: start;
+}
+
+.rodape-menu a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--fundo);
+    text-decoration: none;
+}
+
+.rodape-menu a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--sol);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.rodape-contato p + p {
+    margin-top: 16px;
+} 
+
+.rodape-fim {
+    display: grid;
+    gap: 4px;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 0.875rem;
+    border-top: 1px solid var(--linha-verde);
+}
+
+.rodape-autor {
+    padding: 12px 0;
+    font-weight: 600;
+    color: var(--sol);
+    text-underline-offset: 3px;
+}
+
+.rodape-autor:hover {
+    color: var(--fundo);
 }
 
 /*Tablet e computador*/
@@ -722,6 +879,35 @@ a {
         align-items: start;
         gap: 56px;
         margin-top: 40px;
+    }
+
+    .duvidas {
+        grid-template-columns: 1fr 1.6fr;
+        gap: 64px;
+    }
+
+    .local-grade {
+        grid-template-columns: 1.4fr 1fr;
+        gap: 64px;
+    }
+
+    .rodape {
+        padding: 72px 0 32px;
+    }
+
+    .rodape-grade {
+        grid-template-columns: 1.5fr 1fr 1.2fr;
+        gap:48px;
+    }
+
+    .rodape-contato {
+        padding-top: 9px;
+    }
+
+    .rodape-fim {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 56px;
     }
 
     .menu {
