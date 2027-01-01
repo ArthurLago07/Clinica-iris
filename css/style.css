@@ -414,6 +414,56 @@ a {
     margin-top: 20px;
 }
 
+/*Avaliação*/
+.avaliacao-resumo {
+    max-width: 34rem;
+    margin-top: 16px;
+    font-size: 1.125rem;
+}
+
+.bilhete {
+    max-width: 15rem;
+    margin-top: 24px;
+    font-family: "Caveat", cursive;
+    font-size: 1.625rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--azul);
+    transform: rotate(-3deg);
+}
+
+.passos {
+    display: grid;
+    gap: 32px;
+    margin-top: 40px;
+    list-style: none;
+}
+
+.passos li {
+    padding-top: 16px;
+    border-top: 2px solid var(--verde);
+}
+
+.passo-momento {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--verde);
+}
+
+.passos h3 {
+    margin: 4px 0 10px;
+    font-size: 1.75rem;
+}
+
+.avaliacao-aviso {
+    margin-top: 40px;
+}
+
+.avaliacao-aviso strong {
+    font-weight: 600;
+    color: var(--verde);
+}
+
 /*Rodapé*/
 .rodape {
     padding: 48px 0;
@@ -485,6 +535,34 @@ a {
 
     .ficha-lista dd {
         margin-top: 0;
+    }
+
+    .avaliacao-topo {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 48px;
+    }
+
+    .bilhete {
+        flex-shrink: 0;
+        margin-top: 0;
+        font-size: 1.875rem;
+    }
+
+    .passos {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: start;
+        gap: 40px;
+        margin-top: 56px;
+    }
+
+    .passos li:nth-child(2) {
+        margin-top: 40px;
+    }
+
+    .passos li:nth-child(3) {
+        margin-top: 80px;
     }
 
     .menu {
