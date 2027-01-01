@@ -18,7 +18,7 @@ O botão do WhatsApp abre sem número, porque a clínica não existe. Nada do qu
 
 ## Tecnologias
 
-HTML, CSS e JavaScript puros,sem frameworks nem bibliotecas.
+HTML, CSS e JavaScript puros, sem frameworks nem bibliotecas.
 
 ## Como abrir no computador
 
