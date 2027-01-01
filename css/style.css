@@ -1,3 +1,17 @@
+/*Cores*/
+:root {
+    --verde: #173F35;
+    --verde-escuro: #0E2B24;
+    --salvia: #D9E8DD;
+    --azul: #1D4E89;
+    --sol: #E9C46A;
+    --fundo: #F4F7F5;
+
+    --texto: #335047;
+    --linha: #C9D6CD;
+    --rejunte: #BCC9C0;
+}
+
 /*Base*/
 * {
     box-sizing: border-box;
@@ -11,17 +25,46 @@ html {
 }
 
 body {
-    font-family: sans-serif;
+    font-family: "Public Sans", sans-serif;
     line-height: 1.6;
+    color: var(--texto);
+    background: var(--fundo);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Newsreader", serif;
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--verde);
+    text-wrap: balance;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4.25rem);
+    letter-spacing: -0.015em;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.01em;
 }
 
 a {
     color: inherit;
 }
 
+:focus-visible {
+    outline: 3px solid var(--sol);
+    outline-offset: 2px;
+    border-radius: 6px;
+    box-shadow: 0 0 0 7px var(--verde);
+}
+
 .largura {
     width: 100%;
-    max-width: 1160px;
+    max-width: 1166px;
     margin: 0 auto;
     padding: 0 16px;
 }
@@ -37,7 +80,8 @@ a {
     left: 16px;
     z-index: 20;
     padding: 12px 16px;
-    background: white;
+    color: var(--verde);
+    background: var(--fundo);
 }
 
 .pular:focus {
@@ -49,15 +93,16 @@ a {
     position: sticky;
     top: 0;
     z-index: 10;
-    background: white;
-    border-bottom: 1px solid #ccc;
+    color: var(--verde);
+    background: var(--fundo);
+    border-bottom: 1px solid var(--linha);
 }
 
 .topo-linha {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 8px;
     min-height: 72px;
 }
 
@@ -66,14 +111,17 @@ a {
     align-items: center;
     gap: 8px;
     min-height: 44px;
+    font-family: "Newsreader", serif;
     font-size: 1.25rem;
+    font-weight: 500;
     text-decoration: none;
     white-space: nowrap;
 }
 
 .logo-arco {
-    width: 26px;
-    height: 30px;
+    width: 24px;
+    height: 27px;
+    margin-bottom: 4px;
 }
 
 .menu {
@@ -86,15 +134,73 @@ a {
     justify-content: center;
     min-height: 48px;
     padding: 0 12px;
-    border: 1px solid;
+    font-weight: 600;
+    color: var(--fundo);
+    background: var(--verde);
+    border-radius: 6px;
     text-decoration: none;
     white-space: nowrap;
+}
+
+.botao:hover {
+    background: var(--verde-escuro);
+}
+
+/*Azulejos*/
+.pecas {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+.peca-base {
+    fill: var(--base);
+}
+
+.peca-desenho {
+    fill: var(--desenho);
+}
+
+.peca-luz {
+    fill: var(--sol);
+}
+
+.verde {
+    --base: var(--salvia);
+    --desenho: var(--verde);
+}
+
+.azul {
+    --base: white;
+    --desenho: var(--azul);
+}
+
+.noite {
+    --base: var(--verde);
+    --desenho: var(--salvia);
+}
+
+.tom-1 {
+    opacity: 0.94;
+}
+
+.tom-2 {
+    opacity: 0.87;
+}
+
+.faixa {
+    display: block;
+    width: 100%;
+    height: 64px;
+    margin-bottom: 72px;
+    background: var(--rejunte);
 }
 
 /*Rodapé*/
 .rodape {
     padding: 48px 0;
-    border-top: 1px solid #ccc;
+    color: var(--salvia);
+    background: var(--verde);
 }
 
 /*Tablet e computador*/
@@ -107,13 +213,17 @@ a {
         padding: 112px 0;
     }
 
+    .logo {
+        font-size: 1.5rem;
+    }
+
     .botao {
         padding: 0 20px;
     }
 
     .menu {
         display: flex;
-        gap: 28px;
+        gap: 24px;
     }
 
     .menu a {
@@ -125,11 +235,13 @@ a {
 
     .menu a:hover {
         text-decoration: underline;
-        text-underline-offset: 6px;
+        text-decoration-color: var(--sol);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 8px;
     }
 }
 
-/*Para quem prefere menos movimento */
+/*Para quem prefere menos movimento*/
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
