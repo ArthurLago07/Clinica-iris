@@ -2,7 +2,7 @@
 
 Site conceito de uma clínica de estética facial na Asa Sul, em Brasília. A clínica é fictícia e o projeto foi feito para estudo e portfólio.
 
-**Ver o site:** https://arthurlago07.github.io/clinica-iris/
+**Ver o site:** https://arthurlago07.github.io/Clinica-iris/
 
 ![Clínica Íris: painel de azulejos em forma de arco ao lado do título](img/compartilhar.png)
 
